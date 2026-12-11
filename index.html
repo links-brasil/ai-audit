@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Julio Moreira — AI Search Visibility (GEO) Audit Portfolio</title>
+  <meta name="description" content="Anonymized AI Search Visibility (GEO) audit samples for independent boutique hotels, clinics, and local businesses. See how ChatGPT, Gemini, and Perplexity recommend your competitors." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+    code, pre { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace; }
+    .tab-active {
+      background-color: #0f172a;
+      color: #ffffff;
+      border-color: #0f172a;
+      box-shadow: 0 4px 14px -2px rgba(15, 23, 42, 0.25);
+    }
+    .tab-inactive {
+      background-color: #ffffff;
+      color: #334155;
+      border-color: #e2e8f0;
+    }
+    .tab-inactive:hover {
+      background-color: #f8fafc;
+      border-color: #cbd5e1;
+    }
+    .code-scroll::-webkit-scrollbar { height: 6px; width: 6px; }
+    .code-scroll::-webkit-scrollbar-track { background: #0f172a; }
+    .code-scroll::-webkit-scrollbar-thumb { background: #334155; border-radius: 9999px; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-indigo-100 selection:text-indigo-900">
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 rounded-xl bg-slate-900 px-4 py-3 text-sm font-medium text-white shadow-xl transition-all">
+    <i data-lucide="check-circle-2" class="h-4 w-4 text-emerald-400"></i>
+    <span id="toastMessage">Copied to clipboard</span>
+  </div>
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
+      <a href="#top" class="flex items-center gap-2.5">
+        <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-slate-900 text-white shadow-sm">
+          <i data-lucide="radar" class="h-5 w-5 text-indigo-300"></i>
+        </span>
+        <div class="leading-tight">
+          <div class="text-sm font-bold tracking-tight text-slate-900">Julio Moreira</div>
+          <div class="text-[11px] font-medium text-slate-500">AI Search Visibility (GEO)</div>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-7 text-sm font-medium text-slate-600 md:flex">
+        <a href="#samples" class="transition hover:text-slate-900">Audit Samples</a>
+        <a href="#deliverables" class="transition hover:text-slate-900">What's Included</a>
+        <a href="#pricing" class="transition hover:text-slate-900">Pricing</a>
+        <a href="#faq" class="transition hover:text-slate-900">FAQ</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button type="button" id="navCtaBtn" class="hidden rounded-lg bg-indigo-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-indigo-700 sm:inline-flex sm:items-center sm:gap-1.5">
+          <span>Book $79 Snapshot</span>
+          <i data-lucide="arrow-right" class="h-4 w-4"></i>
+        </button>
+        <button type="button" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false" class="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-100 md:hidden">
+          <i data-lucide="menu" class="h-5 w-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div id="mobileMenu" class="hidden border-t border-slate-200 bg-white px-4 py-3 md:hidden">
+      <div class="flex flex-col gap-2 text-sm font-medium text-slate-700">
+        <a href="#samples" class="mobile-nav-link rounded-lg px-3 py-2 hover:bg-slate-100">Audit Samples</a>
+        <a href="#deliverables" class="mobile-nav-link rounded-lg px-3 py-2 hover:bg-slate-100">What's Included</a>
+        <a href="#pricing" class="mobile-nav-link rounded-lg px-3 py-2 hover:bg-slate-100">Pricing</a>
+        <a href="#faq" class="mobile-nav-link rounded-lg px-3 py-2 hover:bg-slate-100">FAQ</a>
+        <button type="button" id="mobileCtaBtn" class="mt-1 w-full rounded-lg bg-indigo-600 px-4 py-2.5 text-center text-sm font-semibold text-white hover:bg-indigo-700">
+          Book $79 Snapshot
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden border-b border-slate-200/80 bg-white">
+      <div class="pointer-events-none absolute inset-x-0 -top-24 -z-0 h-72 bg-gradient-to-b from-indigo-50/80 via-white to-transparent"></div>
+      <div class="relative mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
+        <div class="mx-auto max-w-3xl text-center">
+          <div class="mb-5 inline-flex items-center gap-2 rounded-full border border-indigo-200 bg-indigo-50/90 px-3.5 py-1 text-xs font-semibold text-indigo-800">
+            <span class="h-2 w-2 rounded-full bg-indigo-600"></span>
+            Anonymized Client-Ready Audit Portfolio · US &amp; UK Local Businesses
+          </div>
+          <h1 class="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-5xl sm:leading-[1.12]">
+            See What ChatGPT, Gemini &amp; Perplexity Say About Your Business
+          </h1>
+          <p class="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
+            Many independent hotels, clinics, and local businesses have 4.7★+ reviews—yet stay invisible when buyers ask AI assistants who to book. Explore real anonymized diagnostics below to see exactly what we uncover and fix.
+          </p>
+          <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <a href="#samples" class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-slate-900 px-6 py-3.5 text-sm font-semibold text-white shadow-sm transition hover:bg-slate-800 sm:w-auto">
+              <span>Explore Audit Samples</span>
+              <i data-lucide="arrow-down" class="h-4 w-4"></i>
+            </a>
+            <button type="button" id="heroCtaBtn" class="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-6 py-3.5 text-sm font-semibold text-slate-800 transition hover:border-slate-400 hover:bg-slate-50 sm:w-auto">
+              <span>Request $79 AI Snapshot</span>
+              <i data-lucide="sparkles" class="h-4 w-4 text-indigo-600"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- 4 Value Pills -->
+        <div class="mx-auto mt-12 grid max-w-4xl grid-cols-2 gap-3 sm:grid-cols-4">
+          <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-3.5 text-center">
+            <div class="text-sm font-bold text-slate-900">48 Hours</div>
+            <div class="mt-0.5 text-xs text-slate-500">Snapshot Turnaround</div>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-3.5 text-center">
+            <div class="text-sm font-bold text-slate-900">Zero Calls Needed</div>
+            <div class="mt-0.5 text-xs text-slate-500">Async PDF + Audio</div>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-3.5 text-center">
+            <div class="text-sm font-bold text-slate-900">Copy-Paste Assets</div>
+            <div class="mt-0.5 text-xs text-slate-500">JSON-LD &amp; FAQ Copy</div>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-3.5 text-center">
+            <div class="text-sm font-bold text-slate-900">No Login Access</div>
+            <div class="mt-0.5 text-xs text-slate-500">100% Non-Intrusive</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Anonymized Audit Showcase -->
+    <section id="samples" class="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
+      <div class="flex flex-col justify-between gap-5 md:flex-row md:items-end">
+        <div class="max-w-2xl">
+          <div class="text-xs font-bold uppercase tracking-wider text-indigo-600">Interactive Audit Samples</div>
+          <h2 class="mt-1.5 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
+            Inside an AI Visibility (GEO) Audit
+          </h2>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600 sm:text-base">
+            Select an industry below to inspect the visibility scorecard, buyer-intent citation matrix, technical bottlenecks, and ready-to-paste Schema/FAQ deliverables. All identifying client details are redacted.
+          </p>
+        </div>
+
+        <!-- Niche Switcher Tabs -->
+        <div role="tablist" aria-label="Industry Audit Samples" class="flex flex-wrap gap-2">
+          <button type="button" role="tab" data-niche="hotels" aria-selected="true" class="niche-tab tab-active inline-flex items-center gap-2 rounded-xl border px-4 py-2.5 text-sm font-semibold transition">
+            <i data-lucide="building-2" class="h-4 w-4"></i>
+            <span>Boutique Hotels &amp; B&amp;Bs</span>
+          </button>
+          <button type="button" role="tab" data-niche="clinics" aria-selected="false" class="niche-tab tab-inactive inline-flex items-center gap-2 rounded-xl border px-4 py-2.5 text-sm font-semibold transition">
+            <i data-lucide="stethoscope" class="h-4 w-4"></i>
+            <span>Clinics &amp; Med Spas</span>
+          </button>
+          <button type="button" role="tab" data-niche="local" aria-selected="false" class="niche-tab tab-inactive inline-flex items-center gap-2 rounded-xl border px-4 py-2.5 text-sm font-semibold transition">
+            <i data-lucide="briefcase" class="h-4 w-4"></i>
+            <span>Local Services</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Active Case Study Container -->
+      <div class="mt-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-8">
+        <!-- Case Header -->
+        <div class="flex flex-col justify-between gap-4 border-b border-slate-100 pb-6 lg:flex-row lg:items-center">
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <span id="caseBadge" class="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700 ring-1 ring-inset ring-emerald-200">
+                Anonymized Real Audit
+              </span>
+              <span id="caseRegion" class="text-xs font-medium text-slate-500">Southeast US · Historic District</span>
+            </div>
+            <h3 id="caseTitle" class="mt-2 text-xl font-bold text-slate-900 sm:text-2xl">
+              16-Suite Historic Boutique Inn (Redacted)
+            </h3>
+            <p id="caseSubtitle" class="mt-1 text-sm text-slate-600">
+              Strong offline reputation (4.7/5 Google · 378 reviews, 9.0/10 OTA · 337 reviews), yet under-cited in AI travel recommendations.
+            </p>
+          </div>
+
+          <div class="flex shrink-0 items-center gap-4 rounded-2xl border border-slate-200 bg-slate-50 px-5 py-3.5">
+            <div>
+              <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">AI Visibility Score</div>
+              <div class="mt-0.5 flex items-baseline gap-1.5">
+                <span id="caseScore" class="text-3xl font-extrabold text-amber-600">38</span>
+                <span class="text-sm font-semibold text-slate-400">/ 100</span>
+              </div>
+              <div id="caseScoreLabel" class="text-xs font-medium text-amber-700">Moderate-Low Visibility</div>
+            </div>
+            <div class="h-12 w-px bg-slate-200"></div>
+            <div class="text-xs text-slate-600">
+              <div class="font-semibold text-slate-900">Engines Audited</div>
+              <div class="mt-1">ChatGPT · Gemini</div>
+              <div>AI Overviews · Perplexity</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Score Breakdown Chart + Top 3 Bottlenecks -->
+        <div class="mt-7 grid gap-8 lg:grid-cols-12">
+          <div class="lg:col-span-6">
+            <div class="flex items-center justify-between">
+              <h4 class="text-sm font-bold uppercase tracking-wider text-slate-700">5-Pillar Diagnostic Breakdown</h4>
+              <span class="text-xs text-slate-500">Scale: 0–100</span>
+            </div>
+            <div class="relative mt-4 h-64 w-full rounded-xl border border-slate-100 bg-slate-50/50 p-3">
+              <canvas id="visibilityChart"></canvas>
+            </div>
+            <p id="chartNote" class="mt-2.5 text-xs text-slate-500">
+              High offline guest trust is not translating into AI citations because structured FAQ and off-site directory signals are missing.
+            </p>
+          </div>
+
+          <div class="lg:col-span-6">
+            <h4 class="text-sm font-bold uppercase tracking-wider text-slate-700">Top 3 Bottlenecks Uncovered</h4>
+            <div id="bottlenecksList" class="mt-4 space-y-3"></div>
+          </div>
+        </div>
+
+        <!-- Buyer-Intent Citation Matrix -->
+        <div class="mt-10">
+          <div class="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
+            <h4 class="text-sm font-bold uppercase tracking-wider text-slate-700">Buyer-Intent Citation Matrix (Sample Prompts)</h4>
+            <span class="text-xs text-slate-500">Client &amp; competitor names anonymized</span>
+          </div>
+          <div class="mt-3 overflow-x-auto rounded-xl border border-slate-200">
+            <table class="w-full min-w-[640px] border-collapse text-left text-sm">
+              <thead class="bg-slate-50 text-xs font-semibold uppercase tracking-wider text-slate-600">
+                <tr>
+                  <th class="border-b border-slate-200 px-4 py-3">Buyer Query / Source Checked</th>
+                  <th class="border-b border-slate-200 px-4 py-3">Cited?</th>
+                  <th class="border-b border-slate-200 px-4 py-3">Competitor Landscape</th>
+                  <th class="border-b border-slate-200 px-4 py-3">Key Diagnostic Takeaway</th>
+                </tr>
+              </thead>
+              <tbody id="matrixBody" class="divide-y divide-slate-100 bg-white text-slate-700"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Interactive Before / After Deliverable Preview -->
+        <div class="mt-10 rounded-2xl border border-slate-200 bg-slate-900 p-5 text-slate-100 sm:p-6">
+          <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+            <div>
+              <div class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-indigo-300">
+                <i data-lucide="code-2" class="h-4 w-4"></i>
+                <span>Included Implementation Asset</span>
+              </div>
+              <h4 class="mt-1 text-lg font-bold text-white">Ready-to-Paste JSON-LD &amp; High-Citability FAQ Fix</h4>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2">
+              <div class="inline-flex rounded-lg bg-slate-800 p-1 text-xs font-semibold">
+                <button type="button" id="toggleBeforeBtn" class="rounded-md px-3 py-1.5 text-slate-300 transition hover:text-white">
+                  Before (Gap)
+                </button>
+                <button type="button" id="toggleAfterBtn" class="rounded-md bg-indigo-600 px-3 py-1.5 text-white shadow-sm transition">
+                  After (Delivered Fix)
+                </button>
+              </div>
+              <button type="button" id="copyCodeBtn" class="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-800 px-3 py-2 text-xs font-semibold text-slate-200 transition hover:border-slate-600 hover:bg-slate-700">
+                <i data-lucide="copy" class="h-3.5 w-3.5"></i>
+                <span>Copy Snippet</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="codeModeCaption" class="mt-3 rounded-lg bg-slate-800/80 px-3.5 py-2.5 text-xs text-slate-300"></div>
+
+          <pre class="code-scroll mt-3 max-h-80 overflow-auto rounded-xl border border-slate-800 bg-slate-950 p-4 text-xs leading-relaxed text-emerald-300"><code id="codePreview"></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- What's Included -->
+    <section id="deliverables" class="border-y border-slate-200/80 bg-white">
+      <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
+        <div class="mx-auto max-w-2xl text-center">
+          <div class="text-xs font-bold uppercase tracking-wider text-indigo-600">Actionable Deliverables</div>
+          <h2 class="mt-1.5 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
+            Built for Busy Owners—Not 60-Page Fluff
+          </h2>
+          <p class="mt-2 text-sm text-slate-600 sm:text-base">
+            Every audit is delivered asynchronously so you can review findings in 5 minutes and hand the technical fixes straight to your web developer.
+          </p>
+        </div>
+
+        <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-2xl border border-slate-200 bg-slate-50/60 p-6">
+            <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-100 text-indigo-700">
+              <i data-lucide="file-text" class="h-5 w-5"></i>
+            </div>
+            <h3 class="mt-4 text-base font-bold text-slate-900">Executive PDF Report</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              Clear 0–100 visibility score, exact buyer prompts tested, competitor citation gaps, and prioritized fixes.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 bg-slate-50/60 p-6">
+            <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-100 text-emerald-700">
+              <i data-lucide="headphones" class="h-5 w-5"></i>
+            </div>
+            <h3 class="mt-4 text-base font-bold text-slate-900">3–5 Min Audio Walkthrough</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              Listen to your key findings and top quick wins while commuting—zero Zoom calls or scheduling friction.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 bg-slate-50/60 p-6">
+            <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-100 text-amber-700">
+              <i data-lucide="braces" class="h-5 w-5"></i>
+            </div>
+            <h3 class="mt-4 text-base font-bold text-slate-900">Copy-Paste Schema &amp; FAQs</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              Clean JSON-LD code (`Hotel`, `MedicalBusiness`, `LocalBusiness`, `FAQPage`) plus high-citability Q&amp;A copy.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-slate-200 bg-slate-50/60 p-6">
+            <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-sky-100 text-sky-700">
+              <i data-lucide="map" class="h-5 w-5"></i>
+            </div>
+            <h3 class="mt-4 text-base font-bold text-slate-900">90-Day Action Roadmap</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-600">
+              Step-by-step sequence: Days 1–14 quick wins, Days 15–45 off-site citations, and Days 46–90 re-testing.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
+      <div class="mx-auto max-w-2xl text-center">
+        <div class="text-xs font-bold uppercase tracking-wider text-indigo-600">Simple Pricing</div>
+        <h2 class="mt-1.5 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
+          Start Small. Upgrade With 100% Credit.
+        </h2>
+        <p class="mt-2 text-sm text-slate-600 sm:text-base">
+          No long-term lock-in. Test your AI visibility with the $79 Snapshot first—if you upgrade to the Full Audit, every dollar is credited.
+        </p>
+      </div>
+
+      <div class="mt-10 grid gap-6 lg:grid-cols-3">
+        <!-- Tier 1 -->
+        <div class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
+          <div>
+            <div class="text-xs font-bold uppercase tracking-wider text-slate-500">Fast Diagnostic</div>
+            <h3 class="mt-2 text-xl font-bold text-slate-900">AI Visibility Snapshot</h3>
+            <div class="mt-4 flex items-baseline gap-1">
+              <span class="text-4xl font-extrabold text-slate-900">$79</span>
+              <span class="text-sm font-medium text-slate-500">one-time</span>
+            </div>
+            <p class="mt-3 text-sm text-slate-600">
+              Delivered in 48 hours. Ideal for verifying where you stand vs. local competitors before committing to a full plan.
+            </p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-700">
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"></i><span>15 buyer-intent prompts tested across AI engines</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"></i><span>AI Visibility Score + top competitor citation list</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"></i><span>3–5 minute Executive Audio Walkthrough</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"></i><span>Top 3 immediate technical &amp; content fixes</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-indigo-600"></i><span class="font-semibold text-indigo-700">100% credited toward Full Audit upgrade</span></li>
+            </ul>
+          </div>
+          <button type="button" data-package="AI Visibility Snapshot ($79)" class="open-modal-btn mt-8 w-full rounded-xl border border-slate-900 bg-white px-4 py-3 text-sm font-semibold text-slate-900 transition hover:bg-slate-900 hover:text-white">
+            Request $79 Snapshot
+          </button>
+        </div>
+
+        <!-- Tier 2 (Featured) -->
+        <div class="relative flex flex-col justify-between rounded-2xl border-2 border-indigo-600 bg-white p-7 shadow-lg">
+          <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 rounded-full bg-indigo-600 px-3.5 py-1 text-xs font-bold text-white shadow-sm">
+            Most Popular
+          </span>
+          <div>
+            <div class="text-xs font-bold uppercase tracking-wider text-indigo-600">Complete Blueprint</div>
+            <h3 class="mt-2 text-xl font-bold text-slate-900">Full GEO Audit + 90-Day Plan</h3>
+            <div class="mt-4 flex items-baseline gap-1">
+              <span class="text-4xl font-extrabold text-slate-900">$297</span>
+              <span class="text-sm font-medium text-slate-500">one-time</span>
+            </div>
+            <p class="mt-3 text-sm text-slate-600">
+              Delivered in 4 business days. Complete diagnostic plus ready-to-paste Schema code and FAQ copy for your site.
+            </p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-700">
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"></i><span>30 buyer-intent prompts across ChatGPT, Gemini, AI Overviews &amp; Perplexity</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"></i><span>10-point AI crawler, robots.txt &amp; entity check</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"></i><span>Custom JSON-LD Schema + 5–8 high-citability FAQs</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"></i><span>Off-site directory &amp; authority citation gap plan</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"></i><span>Executive PDF + Audio Walkthrough + 90-Day Plan</span></li>
+            </ul>
+          </div>
+          <button type="button" data-package="Full GEO Audit + 90-Day Plan ($297)" class="open-modal-btn mt-8 w-full rounded-xl bg-indigo-600 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-indigo-700">
+            Request $297 Full Audit
+          </button>
+        </div>
+
+        <!-- Tier 3 -->
+        <div class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
+          <div>
+            <div class="text-xs font-bold uppercase tracking-wider text-slate-500">Ongoing Tracking</div>
+            <h3 class="mt-2 text-xl font-bold text-slate-900">Monthly GEO Retainer</h3>
+            <div class="mt-4 flex items-baseline gap-1">
+              <span class="text-4xl font-extrabold text-slate-900">$247</span>
+              <span class="text-sm font-medium text-slate-500">/ month</span>
+            </div>
+            <p class="mt-3 text-sm text-slate-600">
+              Cancel anytime. Stay ahead as AI search models update recommendations and local competitors catch on.
+            </p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-700">
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"></i><span>Monthly 30-prompt AI visibility re-benchmarking</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"></i><span>Competitor citation movement &amp; share-of-voice tracking</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"></i><span>2 new AI-optimized FAQ or local guide blocks / mo</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"></i><span>Ongoing Schema, NAP &amp; directory hygiene updates</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check" class="mt-0.5 h-4 w-4 shrink-0 text-emerald-600"></i><span>Monthly concise PDF + Audio progress recap</span></li>
+            </ul>
+          </div>
+          <button type="button" data-package="Monthly GEO Retainer ($247/mo)" class="open-modal-btn mt-8 w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-3 text-sm font-semibold text-slate-800 transition hover:border-slate-400 hover:bg-slate-100">
+            Inquire About Retainer
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="border-t border-slate-200/80 bg-white">
+      <div class="mx-auto max-w-3xl px-4 py-14 sm:px-6 sm:py-20">
+        <div class="text-center">
+          <div class="text-xs font-bold uppercase tracking-wider text-indigo-600">Common Questions</div>
+          <h2 class="mt-1.5 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
+            How It Works
+          </h2>
+        </div>
+
+        <div id="faqList" class="mt-8 divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-slate-50/40"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-slate-900 text-slate-300">
+    <div class="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-4 py-10 sm:flex-row sm:items-center sm:px-6">
+      <div>
+        <div class="text-base font-bold text-white">Julio Moreira · AI Search Visibility (GEO)</div>
+        <p class="mt-1 text-xs text-slate-400">
+          Helping independent hotels, clinics, and local businesses get cited by ChatGPT, Gemini, and Perplexity.
+        </p>
+        <p class="mt-2 text-[11px] text-slate-500">
+          Privacy notice: All portfolio samples shown on this page are anonymized or illustrative frameworks to protect client confidentiality.
+        </p>
+      </div>
+      <div class="flex flex-col items-start gap-2 sm:items-end">
+        <button type="button" id="footerCopyEmailBtn" class="inline-flex items-center gap-2 rounded-lg border border-slate-700 bg-slate-800 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-slate-700">
+          <i data-lucide="mail" class="h-3.5 w-3.5 text-indigo-300"></i>
+          <span>consultoria.jmoreira@gmail.com</span>
+        </button>
+        <span class="text-[11px] text-slate-500">Click to copy email · Replies within 1 business day</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Request / Contact Modal -->
+  <div id="contactModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 p-4 backdrop-blur-sm">
+    <div class="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-6 shadow-2xl">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span class="inline-flex rounded-full bg-indigo-50 px-2.5 py-0.5 text-xs font-semibold text-indigo-700">No Calls Required</span>
+          <h3 id="modalTitle" class="mt-1.5 text-lg font-bold text-slate-900">Request Your AI Visibility Audit</h3>
+        </div>
+        <button type="button" id="closeModalBtn" aria-label="Close modal" class="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-600">
+          <i data-lucide="x" class="h-5 w-5"></i>
+        </button>
+      </div>
+
+      <p class="mt-2 text-sm text-slate-600">
+        Send a quick email with your business name and website URL. You'll receive a USD payment link / invoice and a 2-minute onboarding form right away.
+      </p>
+
+      <div class="mt-4 space-y-3">
+        <div>
+          <label for="modalPackage" class="block text-xs font-semibold text-slate-700">Selected Package</label>
+          <select id="modalPackage" class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-200">
+            <option value="AI Visibility Snapshot ($79)">AI Visibility Snapshot ($79 — 48h)</option>
+            <option value="Full GEO Audit + 90-Day Plan ($297)">Full GEO Audit + 90-Day Plan ($297)</option>
+            <option value="Monthly GEO Retainer ($247/mo)">Monthly GEO Retainer ($247/mo)</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="modalBusiness" class="block text-xs font-semibold text-slate-700">Your Business Name &amp; Website (optional)</label>
+          <input id="modalBusiness" type="text" placeholder="e.g., Harborview Inn — harborviewinn.com" class="mt-1 w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-200" />
+        </div>
+      </div>
+
+      <div class="mt-6 flex flex-col gap-2.5">
+        <a id="mailtoLink" href="mailto:consultoria.jmoreira@gmail.com" class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-indigo-700">
+          <i data-lucide="send" class="h-4 w-4"></i>
+          <span>Open Pre-Filled Email</span>
+        </a>
+        <button type="button" id="modalCopyEmailBtn" class="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-slate-50">
+          <i data-lucide="copy" class="h-4 w-4"></i>
+          <span>Copy Email (consultoria.jmoreira@gmail.com)</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const CASES = {
+      hotels: {
+        badge: 'Anonymized Real Audit · Hospitality',
+        badgeStyle: 'bg-emerald-50 text-emerald-700 ring-emerald-200',
+        region: 'Southeast US Coastal City · Historic District',
+        title: '16-Suite Historic Boutique Inn (Redacted)',
+        subtitle: 'Strong offline satisfaction (4.7/5 Google · 378 reviews, 9.0/10 OTA · 337 reviews), yet under-cited when travelers ask AI assistants where to stay.',
+        score: 38,
+        scoreColor: 'text-amber-600',
+        scoreLabel: 'Moderate-Low AI Visibility',
+        chartLabels: ['Review & Trust Signals', 'Public Crawlability', 'Entity & Name Consistency', 'Off-Site Directory Citations', 'Structured FAQ & Schema'],
+        chartValues: [88, 72, 42, 25, 15],
+        chartNote: 'Based on an anonymized real audit: strong guest reviews are held back by missing FAQPage schema, split OTA naming, and absence from boutique directories.',
+        bottlenecks: [
+          {
+            title: 'No Indexed FAQ Hub or FAQPage Schema',
+            severity: 'High Impact',
+            detail: 'Key buyer questions (keyless check-in, no elevator in historic building, parking, walking distance, pet policy) have no structured Q&A page for LLMs to extract.'
+          },
+          {
+            title: 'Split Brand Entity Across Website & OTAs',
+            severity: 'High Impact',
+            detail: 'Property name varies between the official site and major OTAs, and a legacy OTA URL slug weakens brand-to-domain entity matching.'
+          },
+          {
+            title: 'Missing From High-Weight Boutique Directories',
+            severity: 'Medium-High Impact',
+            detail: 'Absent from major curated boutique hotel lists and travel-editorial roundups heavily ingested by ChatGPT, Gemini, and Perplexity.'
+          }
+        ],
+        matrix: [
+          {
+            query: '"Best boutique hotels in [City]" (Travel Editorial)',
+            status: 'Partial',
+            competitors: '4 nearby historic inns cited as top picks',
+            takeaway: 'Mentioned briefly only as a budget pick; missing historic & handcrafted suite positioning.'
+          },
+          {
+            query: '"Where to stay in [City] Historic District?" (Reddit)',
+            status: 'Yes',
+            competitors: '4 local boutique inns mentioned',
+            takeaway: 'Positive organic mention—high leverage once backed by unified on-site entity clarity.'
+          },
+          {
+            query: '"Curated boutique hotels in [City]" (Boutique Directory)',
+            status: 'No',
+            competitors: '5 local luxury & historic competitors listed',
+            takeaway: 'Major off-site visibility gap on a boutique-focused authority directory.'
+          },
+          {
+            query: '"Top 10 boutique hotels in [City]" (Points Editorial)',
+            status: 'No',
+            competitors: '4 competing downtown boutique properties',
+            takeaway: 'Absent from travel-editorial roundups frequently cited in AI Overviews.'
+          },
+          {
+            query: '"Best boutique hotel near [Landmark]" (OTA Guide)',
+            status: 'No',
+            competitors: '4 competing historic inns in spotlight',
+            takeaway: '9.0/10 listing exists separately, but legacy URL slug dilutes brand match.'
+          }
+        ],
+        beforeCaption: 'BEFORE: No unified Hotel + FAQPage JSON-LD detected on the site, and no dedicated /faqs page answering high-intent stay questions.',
+        beforeCode: `<!-- Current Site <head> Diagnostic -->
+<!-- Missing: Unified @graph Hotel entity with alternateName & sameAs -->
+<!-- Missing: /faqs page & FAQPage JSON-LD schema -->
+
+Status:
+- Keyless check-in & arrival instructions: Buried in post-booking emails
+- Historic building (no elevator) disclosure: Not structured for AI answers
+- Brand name across OTAs: Inconsistent + legacy URL slug`,
+        afterCaption: 'AFTER: Copy-paste unified Hotel + FAQPage JSON-LD delivered in the audit (redacted sample), ready for WordPress, Squarespace, or Wix.',
+        afterCode: `<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Hotel",
+      "@id": "https://example-boutique-inn.com/#hotel",
+      "name": "[Redacted Boutique Inn]",
+      "url": "https://example-boutique-inn.com/",
+      "numberOfRooms": 16,
+      "petsAllowed": false,
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "[City]",
+        "addressRegion": "[State]",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://maps.google.com/?cid=REDACTED",
+        "https://www.tripadvisor.com/REDACTED"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example-boutique-inn.com/faqs/#faqpage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does check-in work at [Redacted Boutique Inn]?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The inn offers a keyless arrival experience with online pre-registration 24 hours before check-in and mobile smart-lock access, backed by daily phone and text guest support."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the historic property have an elevator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because the inn occupies a restored 19th-century historic building, there is no elevator. Guests with mobility preferences can request a ground-floor suite when booking."
+          }
+        }
+      ]
+    }
+  ]
+}
+<\/script>`
+      },
+      clinics: {
+        badge: 'Illustrative Framework · Healthcare & Clinics',
+        badgeStyle: 'bg-sky-50 text-sky-700 ring-sky-200',
+        region: 'US Metro Area · Private Practice Example',
+        title: 'Cosmetic Dental & Wellness Clinic (Illustrative Sample)',
+        subtitle: 'Demonstrates how our GEO audit diagnoses patient-intent visibility gaps for private dental practices, med spas, and specialty clinics.',
+        score: 34,
+        scoreColor: 'text-amber-600',
+        scoreLabel: 'Illustrative Baseline Score',
+        chartLabels: ['Patient Reviews & Trust', 'Public Crawlability', 'Doctor & Clinic Entity', 'Medical Directory Citations', 'Procedure FAQ & Schema'],
+        chartValues: [84, 68, 38, 30, 12],
+        chartNote: 'Illustrative framework showing the most common AI search bottlenecks we audit for independent clinics and med spas.',
+        bottlenecks: [
+          {
+            title: 'Treatment Details & Recovery FAQs Locked Behind Phone Calls',
+            severity: 'High Impact',
+            detail: 'Patients ask AI about downtime, financing, PPO insurance, and consultation steps—sites without concise factual Q&As get skipped in favor of competitors.'
+          },
+          {
+            title: 'Missing MedicalBusiness & Physician Entity Linking',
+            severity: 'High Impact',
+            detail: 'Lead clinicians lack structured credentials (MedicalBusiness / Dentist + sameAs links to Healthgrades, Zocdoc, and state boards) that build AI trust.'
+          },
+          {
+            title: 'Generic Service Pages Without Local Neighborhood Context',
+            severity: 'Medium-High Impact',
+            detail: 'Procedure pages list broad descriptions instead of clear service areas, parking/access info, and specific treatment comparisons.'
+          }
+        ],
+        matrix: [
+          {
+            query: '"Best cosmetic dentist for veneers in [City]"',
+            status: 'No',
+            competitors: '3 competing metro practices cited',
+            takeaway: 'Competitors publish clear veneer process timelines, materials, and clinician credentials.'
+          },
+          {
+            query: '"Top-rated clinic accepting PPO insurance near [Area]"',
+            status: 'No',
+            competitors: '2 local multi-doctor clinics cited',
+            takeaway: 'Accepted insurance & financing options are not stated in crawlable plain text.'
+          },
+          {
+            query: '"Non-surgical facial rejuvenation consultation [City]"',
+            status: 'Partial',
+            competitors: '4 competing med spas cited',
+            takeaway: 'Listed in directory snippets, but AI lacks clear differentiators to recommend first.'
+          },
+          {
+            query: '"Clinics with transparent consultation pricing in [City]"',
+            status: 'No',
+            competitors: '2 boutique clinics with dedicated FAQ hubs',
+            takeaway: 'Adding a 6-question transparent pre-visit FAQ unlocks direct AI citations.'
+          }
+        ],
+        beforeCaption: 'BEFORE: Service pages rely on generic marketing copy with no MedicalBusiness / Dentist JSON-LD or structured patient FAQs.',
+        beforeCode: `<!-- Typical Clinic Website Gap -->
+<!-- Missing: MedicalBusiness / Dentist schema with medicalSpecialty -->
+<!-- Missing: Structured FAQPage answering insurance, downtime & booking -->
+
+Common Diagnostic Findings:
+- Insurance & financing details: Image banner or "call for details" only
+- Clinician credentials: Not linked via sameAs to authoritative profiles
+- Procedure FAQs: Absent or buried across disconnected blog posts`,
+        afterCaption: 'AFTER: Illustrative MedicalBusiness + FAQPage JSON-LD structure delivered ready for copy-paste deployment.',
+        afterCode: `<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Dentist",
+      "@id": "https://example-clinic.com/#clinic",
+      "name": "[Redacted Dental & Wellness Clinic]",
+      "url": "https://example-clinic.com/",
+      "medicalSpecialty": ["CosmeticDentistry", "RestorativeDentistry"],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "[City]",
+        "addressRegion": "[State]",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://maps.google.com/?cid=REDACTED",
+        "https://www.healthgrades.com/REDACTED"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example-clinic.com/faqs/#faqpage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does the clinic accept PPO dental insurance and financing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The clinic submits out-of-network claims for most major PPO dental plans and offers 0% introductory monthly payment plans for cosmetic and restorative treatments."
+          }
+        }
+      ]
+    }
+  ]
+}
+<\/script>`
+      },
+      local: {
+        badge: 'Illustrative Framework · Local Services',
+        badgeStyle: 'bg-indigo-50 text-indigo-700 ring-indigo-200',
+        region: 'US Metro Area · High-Ticket Local Service Example',
+        title: 'Boutique Architecture & Remodeling Firm (Illustrative Sample)',
+        subtitle: 'Demonstrates how our GEO audit positions high-ticket local service firms (law, architecture, design-build, advisory) for AI recommendations.',
+        score: 41,
+        scoreColor: 'text-amber-600',
+        scoreLabel: 'Illustrative Baseline Score',
+        chartLabels: ['Client Reviews & Trust', 'Public Crawlability', 'Service Area Clarity', 'Local Authority Mentions', 'Process FAQ & Schema'],
+        chartValues: [86, 74, 48, 34, 18],
+        chartNote: 'Illustrative framework highlighting how visual-heavy portfolios often miss the structured text and service-area signals AI engines rely on.',
+        bottlenecks: [
+          {
+            title: 'Image-Heavy Portfolio Without Crawlable Project Specs',
+            severity: 'High Impact',
+            detail: 'Photos look great to humans, but AI assistants cannot tell project scope, neighborhoods served, or typical timelines without structured text summaries.'
+          },
+          {
+            title: 'Missing LocalBusiness + areaServed + Service Schema',
+            severity: 'High Impact',
+            detail: 'Without explicit JSON-LD defining service categories and target cities, AI assistants default to larger regional directories.'
+          },
+          {
+            title: 'No Pre-Consultation Scope & Timeline FAQ',
+            severity: 'Medium-High Impact',
+            detail: 'High-intent buyers ask AI about permits, design-build timelines, and minimum project budgets—answering clearly wins qualified inquiries.'
+          }
+        ],
+        matrix: [
+          {
+            query: '"Best residential remodeling firm in [City]"',
+            status: 'No',
+            competitors: '3 competing design-build firms cited',
+            takeaway: 'Cited competitors publish clear neighborhood coverage and step-by-step process FAQs.'
+          },
+          {
+            query: '"Boutique architect for historic home renovation [City]"',
+            status: 'Partial',
+            competitors: '2 local architecture studios cited',
+            takeaway: 'Appears on Houzz, but official website lacks structured specialization signals.'
+          },
+          {
+            query: '"How long does a full kitchen remodel take in [City]?"',
+            status: 'No',
+            competitors: '2 local contractors with FAQ hubs cited',
+            takeaway: 'Publishing concise factual timeline answers positions the firm as the cited local expert.'
+          }
+        ],
+        beforeCaption: 'BEFORE: Photo-only project galleries with no structured LocalBusiness, Service, or FAQPage data for AI search engines.',
+        beforeCode: `<!-- Typical Local Service Website Gap -->
+<!-- Missing: LocalBusiness + areaServed + Service JSON-LD -->
+<!-- Missing: Transparent process, permitting & timeline FAQs -->
+
+Common Diagnostic Findings:
+- Portfolio pages: High-res photos with minimal factual context
+- Service area: Mentioned vaguely in footer without structured schema
+- Buyer questions: Unanswered on-site, causing AI to cite competitors`,
+        afterCaption: 'AFTER: Illustrative LocalBusiness + FAQPage JSON-LD snippet tailored for high-ticket local service firms.',
+        afterCode: `<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://example-designbuild.com/#business",
+      "name": "[Redacted Design-Build Studio]",
+      "url": "https://example-designbuild.com/",
+      "areaServed": ["[Primary City]", "[Adjacent Suburb 1]", "[Adjacent Suburb 2]"],
+      "sameAs": [
+        "https://maps.google.com/?cid=REDACTED",
+        "https://www.houzz.com/REDACTED"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example-designbuild.com/faqs/#faqpage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long does a full-home or kitchen remodel typically take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Design and permitting typically take 6 to 10 weeks, followed by 10 to 16 weeks of construction depending on structural scope and local inspection schedules."
+          }
+        }
+      ]
+    }
+  ]
+}
+<\/script>`
+      }
+    };
+
+    const FAQS = [
+      {
+        q: 'Do you need login access to my website or Google Business Profile?',
+        a: 'No. Every audit is 100% non-intrusive and conducted from public search, AI assistants, and front-end site inspection. You receive copy-paste files that you or your web developer can deploy in minutes.'
+      },
+      {
+        q: 'How does the $79 Snapshot credit work if I upgrade?',
+        a: 'If you start with the $79 AI Visibility Snapshot and decide to upgrade to the Full GEO Audit ($297) within 14 days, the full $79 is credited—so you only pay the $218 difference.'
+      },
+      {
+        q: 'Why is there no Zoom call required?',
+        a: 'Independent owners are busy running their business. Instead of scheduling a 45-minute pitch call, you receive a concise PDF report plus a 3–5 minute executive audio walkthrough you can listen to anytime, with email Q&A included.'
+      },
+      {
+        q: 'How do payments and onboarding work?',
+        a: 'Once you request your package by email, I send a simple USD invoice (ACH, Wire, or card link). Right after payment, you fill out a 2-minute onboarding form with your website URL and top offerings, and your 48-hour clock starts.'
+      },
+      {
+        q: 'Are the hotel and clinic samples on this page real clients?',
+        a: 'The Boutique Hotel case study is based on a real, anonymized audit conducted for an independent historic inn in the Southeast US (with all identifying names and addresses redacted). The Clinics and Local Services tabs are clearly marked illustrative frameworks showing how the exact same methodology adapts to those industries.'
+      }
+    ];
+
+    let activeNiche = 'hotels';
+    let codeMode = 'after';
+    let visibilityChart = null;
+    let toastTimeout = null;
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toastMessage');
+      toastMsg.textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2400);
+    }
+
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (e) {
+        showToast('Please copy manually: consultoria.jmoreira@gmail.com');
+      }
+      document.body.removeChild(ta);
+    }
+
+    function statusBadgeHtml(status) {
+      if (status === 'Yes') {
+        return '<span class="inline-flex items-center rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700 ring-1 ring-inset ring-emerald-200">Yes</span>';
+      }
+      if (status === 'Partial') {
+        return '<span class="inline-flex items-center rounded-full bg-amber-50 px-2.5 py-0.5 text-xs font-semibold text-amber-700 ring-1 ring-inset ring-amber-200">Partial</span>';
+      }
+      return '<span class="inline-flex items-center rounded-full bg-rose-50 px-2.5 py-0.5 text-xs font-semibold text-rose-700 ring-1 ring-inset ring-rose-200">Not Cited</span>';
+    }
+
+    function renderChart(labels, values) {
+      const ctx = document.getElementById('visibilityChart').getContext('2d');
+      const colors = values.map(v => v >= 70 ? '#10b981' : (v >= 40 ? '#f59e0b' : '#f43f5e'));
+
+      if (visibilityChart) {
+        visibilityChart.data.labels = labels;
+        visibilityChart.data.datasets[0].data = values;
+        visibilityChart.data.datasets[0].backgroundColor = colors;
+        visibilityChart.update();
+        return;
+      }
+
+      visibilityChart = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels,
+          datasets: [{
+            label: 'Score (0-100)',
+            data: values,
+            backgroundColor: colors,
+            borderRadius: 6,
+            barThickness: 20
+          }]
+        },
+        options: {
+          indexAxis: 'y',
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                label: (context) => ` Score: ${context.raw} / 100`
+              }
+            }
+          },
+          scales: {
+            x: {
+              min: 0,
+              max: 100,
+              grid: { color: '#e2e8f0' },
+              ticks: { color: '#64748b', font: { size: 11 } }
+            },
+            y: {
+              grid: { display: false },
+              ticks: { color: '#334155', font: { size: 12, weight: '500' } }
+            }
+          }
+        }
+      });
+    }
+
+    function renderCodeSection() {
+      const data = CASES[activeNiche];
+      const beforeBtn = document.getElementById('toggleBeforeBtn');
+      const afterBtn = document.getElementById('toggleAfterBtn');
+      const caption = document.getElementById('codeModeCaption');
+      const codeEl = document.getElementById('codePreview');
+
+      if (codeMode === 'before') {
+        beforeBtn.className = 'rounded-md bg-rose-600 px-3 py-1.5 text-white shadow-sm transition';
+        afterBtn.className = 'rounded-md px-3 py-1.5 text-slate-300 transition hover:text-white';
+        caption.textContent = data.beforeCaption;
+        codeEl.textContent = data.beforeCode;
+        codeEl.className = 'text-amber-300';
+      } else {
+        afterBtn.className = 'rounded-md bg-indigo-600 px-3 py-1.5 text-white shadow-sm transition';
+        beforeBtn.className = 'rounded-md px-3 py-1.5 text-slate-300 transition hover:text-white';
+        caption.textContent = data.afterCaption;
+        codeEl.textContent = data.afterCode;
+        codeEl.className = 'text-emerald-300';
+      }
+    }
+
+    function renderNiche(nicheKey) {
+      if (!CASES[nicheKey]) nicheKey = 'hotels';
+      activeNiche = nicheKey;
+      const data = CASES[nicheKey];
+
+      // Update tab visual states
+      document.querySelectorAll('.niche-tab').forEach(btn => {
+        const isSelected = btn.getAttribute('data-niche') === nicheKey;
+        btn.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+        btn.classList.toggle('tab-active', isSelected);
+        btn.classList.toggle('tab-inactive', !isSelected);
+      });
+
+      const badgeEl = document.getElementById('caseBadge');
+      badgeEl.textContent = data.badge;
+      badgeEl.className = `inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold ring-1 ring-inset ${data.badgeStyle}`;
+
+      document.getElementById('caseRegion').textContent = data.region;
+      document.getElementById('caseTitle').textContent = data.title;
+      document.getElementById('caseSubtitle').textContent = data.subtitle;
+
+      const scoreEl = document.getElementById('caseScore');
+      scoreEl.textContent = data.score;
+      scoreEl.className = `text-3xl font-extrabold ${data.scoreColor}`;
+      document.getElementById('caseScoreLabel').textContent = data.scoreLabel;
+      document.getElementById('chartNote').textContent = data.chartNote;
+
+      renderChart(data.chartLabels, data.chartValues);
+
+      // Bottlenecks
+      const bottlenecksEl = document.getElementById('bottlenecksList');
+      bottlenecksEl.innerHTML = data.bottlenecks.map((item, idx) => `
+        <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-4">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-slate-900 text-xs font-bold text-white">${idx + 1}</span>
+              <h5 class="text-sm font-bold text-slate-900">${item.title}</h5>
+            </div>
+            <span class="shrink-0 rounded-md bg-rose-50 px-2 py-0.5 text-[11px] font-semibold text-rose-700">${item.severity}</span>
+          </div>
+          <p class="mt-2 pl-8 text-xs leading-relaxed text-slate-600">${item.detail}</p>
+        </div>
+      `).join('');
+
+      // Citation Matrix
+      const matrixBody = document.getElementById('matrixBody');
+      matrixBody.innerHTML = data.matrix.map(row => `
+        <tr class="hover:bg-slate-50/70">
+          <td class="px-4 py-3 font-medium text-slate-900">${row.query}</td>
+          <td class="px-4 py-3 whitespace-nowrap">${statusBadgeHtml(row.status)}</td>
+          <td class="px-4 py-3 text-xs text-slate-600">${row.competitors}</td>
+          <td class="px-4 py-3 text-xs text-slate-600">${row.takeaway}</td>
+        </tr>
+      `).join('');
+
+      renderCodeSection();
+    }
+
+    function renderFaqs() {
+      const faqList = document.getElementById('faqList');
+      faqList.innerHTML = FAQS.map((item, idx) => `
+        <div class="p-5">
+          <button type="button" data-faq-index="${idx}" aria-expanded="${idx === 0 ? 'true' : 'false'}" class="faq-toggle flex w-full items-center justify-between gap-4 text-left">
+            <span class="text-sm font-bold text-slate-900 sm:text-base">${item.q}</span>
+            <i data-lucide="chevron-down" class="faq-icon h-4 w-4 shrink-0 text-slate-500 transition-transform ${idx === 0 ? 'rotate-180' : ''}"></i>
+          </button>
+          <div class="faq-answer mt-3 text-sm leading-relaxed text-slate-600 ${idx === 0 ? '' : 'hidden'}">
+            ${item.a}
+          </div>
+        </div>
+      `).join('');
+
+      faqList.querySelectorAll('.faq-toggle').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', isExpanded ? 'false' : 'true');
+          const answer = btn.nextElementSibling;
+          const icon = btn.querySelector('.faq-icon');
+          answer.classList.toggle('hidden', isExpanded);
+          icon.classList.toggle('rotate-180', !isExpanded);
+        });
+      });
+    }
+
+    function updateMailtoHref() {
+      const pkg = document.getElementById('modalPackage').value;
+      const biz = document.getElementById('modalBusiness').value.trim();
+      const subject = encodeURIComponent(`AI Visibility Audit Request — ${pkg}`);
+      const bodyLines = [
+        'Hi Julio,',
+        '',
+        `I would like to request the ${pkg}.`,
+        biz ? `Business / Website: ${biz}` : 'Business / Website: [Insert your business name and URL]',
+        '',
+        'Please send over the payment link and onboarding form.'
+      ];
+      const body = encodeURIComponent(bodyLines.join('\n'));
+      document.getElementById('mailtoLink').href = `mailto:consultoria.jmoreira@gmail.com?subject=${subject}&body=${body}`;
+    }
+
+    function openModal(packageName) {
+      const modal = document.getElementById('contactModal');
+      if (packageName) {
+        document.getElementById('modalPackage').value = packageName;
+      }
+      updateMailtoHref();
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('contactModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function detectInitialNiche() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const q = (params.get('niche') || '').toLowerCase();
+        if (CASES[q]) return q;
+        const hash = (window.location.hash || '').replace('#', '').toLowerCase();
+        if (CASES[hash]) return hash;
+      } catch (e) {}
+      return 'hotels';
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      // Niche tabs
+      document.querySelectorAll('.niche-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const niche = btn.getAttribute('data-niche');
+          renderNiche(niche);
+        });
+      });
+
+      // Before / After toggle
+      document.getElementById('toggleBeforeBtn').addEventListener('click', () => {
+        codeMode = 'before';
+        renderCodeSection();
+      });
+      document.getElementById('toggleAfterBtn').addEventListener('click', () => {
+        codeMode = 'after';
+        renderCodeSection();
+      });
+
+      // Copy code button
+      document.getElementById('copyCodeBtn').addEventListener('click', () => {
+        const text = document.getElementById('codePreview').textContent;
+        copyText(text, 'Code snippet copied to clipboard');
+      });
+
+      // Copy email buttons
+      document.getElementById('footerCopyEmailBtn').addEventListener('click', () => {
+        copyText('consultoria.jmoreira@gmail.com', 'Email copied: consultoria.jmoreira@gmail.com');
+      });
+      document.getElementById('modalCopyEmailBtn').addEventListener('click', () => {
+        copyText('consultoria.jmoreira@gmail.com', 'Email copied: consultoria.jmoreira@gmail.com');
+      });
+
+      // Modal triggers
+      document.getElementById('navCtaBtn').addEventListener('click', () => openModal('AI Visibility Snapshot ($79)'));
+      document.getElementById('heroCtaBtn').addEventListener('click', () => openModal('AI Visibility Snapshot ($79)'));
+      document.getElementById('mobileCtaBtn').addEventListener('click', () => {
+        document.getElementById('mobileMenu').classList.add('hidden');
+        openModal('AI Visibility Snapshot ($79)');
+      });
+      document.querySelectorAll('.open-modal-btn').forEach(btn => {
+        btn.addEventListener('click', () => openModal(btn.getAttribute('data-package')));
+      });
+
+      // Modal close & inputs
+      document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+      document.getElementById('contactModal').addEventListener('click', (e) => {
+        if (e.target.id === 'contactModal') closeModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeModal();
+      });
+      document.getElementById('modalPackage').addEventListener('change', updateMailtoHref);
+      document.getElementById('modalBusiness').addEventListener('input', updateMailtoHref);
+
+      // Mobile menu toggle
+      document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+        const menu = document.getElementById('mobileMenu');
+        const expanded = menu.classList.toggle('hidden') === false;
+        document.getElementById('mobileMenuBtn').setAttribute('aria-expanded', expanded ? 'true' : 'false');
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+          document.getElementById('mobileMenu').classList.add('hidden');
+          document.getElementById('mobileMenuBtn').setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // Init views
+      renderFaqs();
+      renderNiche(detectInitialNiche());
+      if (window.lucide && window.lucide.createIcons) {
+        window.lucide.createIcons();
+      }
+    });
+  </script>
+</body>
+</html>
